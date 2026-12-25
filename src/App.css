@@ -1,0 +1,28 @@
+﻿* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", sans-serif; background: #f1f5f9; color: #17243b; }
+.app { max-width: 1200px; margin: auto; padding: 24px; }
+.header { display: flex; justify-content: space-between; align-items: center; padding: 18px 24px; background: #172554; color: white; border-radius: 16px; }
+.brand { display: flex; align-items: center; gap: 10px; font-size: 26px; font-weight: 750; }
+.intro { padding: 20px 4px; }
+h1 { font-size: 36px; margin: 8px 0; }
+h2 { font-size: 20px; margin: 0 0 18px; display: flex; align-items: center; gap: 8px; }
+p { color: #52647c; }
+.panel { background: white; border: 1px solid #dce4ee; border-radius: 16px; padding: 22px; margin-bottom: 18px; box-shadow: 0 4px 14px #17255409; }
+.controls, .actions { display: flex; gap: 12px; align-items: end; flex-wrap: wrap; }
+label { display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; }
+.controls label:nth-child(2) { flex: 1; min-width: 180px; }
+input, select { font: inherit; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; background: white; color: #17243b; }
+button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 11px 16px; border: 0; border-radius: 9px; background: #2563eb; color: white; font-weight: 600; cursor: pointer; }
+button:hover { background: #1d4ed8; }
+.sectionhead { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.pill { background: #dbeafe; color: #1e40af; padding: 6px 12px; border-radius: 20px; font-size: 13px; }
+.visual { min-height: 230px; display: flex; align-items: end; justify-content: center; gap: 8px; padding: 20px 8px; background: #f8fafc; border-radius: 12px; overflow-x: auto; }
+.barwrap { flex: 1; max-width: 90px; min-width: 22px; display: flex; flex-direction: column; align-items: center; gap: 5px; }
+.bar { width: 100%; display: flex; justify-content: center; align-items: center; background: #3b82f6; color: white; border-radius: 7px 7px 2px 2px; font-weight: bold; transition: height .2s, background .2s; }
+.bar.active { background: #f59e0b; }
+.message { font-weight: 600; }
+.metrics { display: grid; grid-template-columns: repeat(auto-fit,minmax(130px,1fr)); gap: 12px; }
+article { background: #eff6ff; padding: 15px; border-radius: 10px; color: #475569; }
+strong { display: block; color: #1d4ed8; font-size: 22px; margin-top: 6px; }
+.error { color: #b91c1c; }
+@media(max-width:600px) { .app { padding: 12px; } .header span { display: none; } h1 { font-size: 27px; } .panel { padding: 14px; } }
